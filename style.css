@@ -1,0 +1,15 @@
+:root{color-scheme:light;--ink:#402716;--leaf:#953919;--line:#e6d1ab}
+*{box-sizing:border-box}
+body{margin:0;background:#fffbf1;color:var(--ink);font:1.05rem/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{border-top:5px solid #aa4818;background:#fff2d6}
+nav,main,footer{margin:auto;max-width:46rem;padding:1.45rem clamp(1.25rem,5vw,3rem)}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.95rem}
+nav strong{font:bold 1.4rem Georgia,serif}nav strong:before{content:"";display:inline-block;vertical-align:-.15em;margin-right:.6em;width:.87em;height:1em;background:radial-gradient(circle,#ae3015 18%,#fff1ce 22% 30%,#ae3015 34% 45%,#fff6da 49%);border:1px solid #bd6618;border-radius:.2em;box-shadow:0 3px #dda034;transform:rotate(-11deg)}
+a{color:var(--leaf);font-weight:600;text-underline-offset:.18em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #29569a;outline-offset:4px}
+h1,h2{font-family:Georgia,serif;line-height:1.2;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,7vw,3.5rem);margin:1.3rem 0 .55rem}
+h2{margin:1.75em 0 .5em;font-size:1.5rem}
+p{margin:.4rem 0 1rem}small,footer{color:#735039}
+address{font-style:normal;background:#f9edcf;border-radius:.8em;padding:1.3rem 1.4rem;margin:1.75rem auto}
+address h2{margin:0 0 .5rem}address p:last-child{margin-bottom:0}footer{border-top:1px solid var(--line);margin-top:1rem}
